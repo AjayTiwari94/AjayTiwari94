@@ -1,23 +1,22 @@
-<div align="center">
+ <div align="center">
 
-<!-- Typing SVG Header -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2000&pause=800&color=0A66C2&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ajay+Tiwari+%F0%9F%91%8B;Data+Analyst+%7C+Business+Analyst;SQL+%7C+Python+%7C+Power+BI+%7C+Tableau;Turning+Raw+Data+into+Decisions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2000&pause=800&color=0A66C2&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Ajay+Tiwari+%F0%9F%91%8B;Data+Engineering+%7C+Data+Analytics;SQL+%7C+Python+%7C+PySpark+%7C+Databricks;Exploring+Data%2C+Solving+Problems" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<p>
-  <strong>B.Tech, Computer Science & Engineering (Artificial Intelligence)</strong><br>
-  Noida Institute of Engineering & Technology &nbsp;|&nbsp; Batch 2022-26 &nbsp;|&nbsp; CGPA: 8.63
-</p>
+<strong>Data Engineering, Management & Governance Associate @ Accenture</strong><br/>
+B.Tech, Computer Science & Engineering (Artificial Intelligence)<br/>
+Noida Institute of Engineering & Technology | 2022-2026 | CGPA: 8.71
 
-<!-- Badges -->
+<br/><br/>
+
 <a href="https://ajay-tiwari94-portfolio.vercel.app">
   <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 &nbsp;
-<a href="https://linkedin.com/in/ajay-tiwari-849725284">
+<a href="https://www.linkedin.com/in/ajaytiwari94/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 &nbsp;
@@ -31,103 +30,129 @@
 
 ## About Me
 
-Fresher Data Analyst with hands-on experience in SQL, Python, Power BI, and Excel. Built three end-to-end analytics projects covering payment fraud detection, customer churn segmentation, and workforce trend analysis; each grounded in real datasets with verified findings. Two months of industry experience at Ethara AI (Gurugram) evaluating LLM outputs across multiple models at scale.
+I look at data with one question in mind: **where is risk or performance being lost, and what can the data tell us about it?**
 
-Currently open to **Data Analyst** and **Business Analyst** roles across Noida, Gurugram, Bengaluru, Mumbai, and Chennai.
+I'm currently working at **Accenture as a Data Engineering, Management & Governance Associate**, building my capabilities in data engineering, data processing, management, and analytics. My hands-on work includes developing PySpark data pipelines on Databricks and working with structured data workflows.
+
+My experience also spans **Data Analytics and AI/ML model evaluation**, with project work covering transaction risk analysis, customer churn, business reporting, and model performance evaluation. Across my projects, I've analyzed **50K+ transactions and 8,000 customer records**, translating raw data into meaningful findings and actionable insights.
+
+I enjoy working across the data lifecycle - from understanding business problems and preparing data to analyzing patterns, evaluating models, and communicating insights.
+
+I'm particularly interested in opportunities across **Data Analytics, Data Engineering, Business Intelligence, and Machine Learning**.
 
 ---
 
 ## Tech Stack
 
-**Languages & Querying**
+**Programming & Querying**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Visualization & BI**
+**Machine Learning & Deep Learning**
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![ANN](https://img.shields.io/badge/ANN-0A66C2?style=for-the-badge)
+![CNN](https://img.shields.io/badge/CNN-0A66C2?style=for-the-badge)
+![RNN](https://img.shields.io/badge/RNN-0A66C2?style=for-the-badge)
 
-**Libraries & Tools**
+**Data Engineering**
+
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Medallion Architecture](https://img.shields.io/badge/Medallion_Architecture-0A66C2?style=for-the-badge)
+![Data Pipelines](https://img.shields.io/badge/Data_Pipelines-0A66C2?style=for-the-badge)
+
+**Data Analysis & Visualization**
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+
+**Additional Knowledge & Tools**
+
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-0A66C2?style=for-the-badge)
+![LIME](https://img.shields.io/badge/LIME-0A66C2?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-**Analytics Capabilities**
-
-![Customer Segmentation](https://img.shields.io/badge/Customer_Segmentation-0A66C2?style=flat-square)
-![Churn Modeling](https://img.shields.io/badge/Churn_Modeling-0A66C2?style=flat-square)
-![Fraud Detection](https://img.shields.io/badge/Fraud_Detection-0A66C2?style=flat-square)
-![KPI Reporting](https://img.shields.io/badge/KPI_Reporting-0A66C2?style=flat-square)
-![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-0A66C2?style=flat-square)
-![Trend Analysis](https://img.shields.io/badge/Trend_Analysis-0A66C2?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
 ## Experience
 
-### LLM Post-Training Intern, Data Analysis & Model Evaluation
-**Ethara AI &nbsp;|&nbsp; Gurugram &nbsp;|&nbsp; Feb 2026 to Apr 2026**
+### Data Engineering, Management and Governance Associate
+**Accenture | Ahmedabad, India | July 2026 - Present**
 
-- Rated **300+ LLM outputs** on instruction following, truthfulness, prompt adherence, and verbosity across 5 project types including STEM reasoning at JEE Advanced level; daily output scaled from **20 to 50 tasks**
-- Completed **40 multi-model comparative evaluations** across Gemini, GPT, Claude, Kimi, and GLM to identify failure points used for model improvement; team scaled from 15 to 50 members based on submission priority
+- Independently developed an end-to-end **PySpark data pipeline on Databricks**, implementing automated Bronze-Silver-Gold processing and workflow orchestration to enable downstream data readiness for the visualization team.
+
+### Data & AI - Databricks Training
+**Accenture | Remote | March 2026 - June 2026**
+
+- Developed a **Price Optimization PoC** using Databricks SQL and Unity Catalog, combining transaction data with competitor benchmarks to assess price elasticity and simulate a potential **2-4% gross-margin improvement**.
+
+### LLM Post-Training Intern - Data Analysis & Model Evaluation
+**Ethara AI | Gurugram, India | February 2026 - April 2026**
+
+- Performed model failure analysis and iterative evaluation across known and unseen datasets, contributing to a team-driven improvement in model effectiveness from **73% to 89.1%**.
+
+### Data Analyst Intern
+**UnicornPost | Noida, India | November 2023 - April 2024**
+
+- Built KPI dashboards and automated analysis workflows using **MySQL, Python, Excel, and Power BI**, identifying operational bottlenecks and contributing to a **20% improvement in the delivery/order workflow**.
 
 ---
 
 ## Projects
 
-### [Banking Transaction & Customer Risk Analysis](https://github.com/AjayTiwari94/Banking-Customer-Risk-Transaction-Analysis)
+### 1. Customer Churn Prediction
+
+**Python | Scikit-learn | Classification | ANN**
+
+- Compared classification models using balanced and imbalanced training strategies, achieving **80.2% accuracy** with Logistic Regression, **79% churn recall** with Balanced SVC, and **79.91% accuracy** with an ANN model.
+
+---
+
+### 2. [Customer Churn Segmentation & Retention Analysis](https://github.com/AjayTiwari94/Customer_Churn_Analysis-Spotify)
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+- Segmented **Spotify users** by churn risk and subscription behaviour, identifying Student users on Mobile devices as the highest-churn segment with a **29.92% churn rate**.
+
+---
+
+### 3. [Customer Transaction & Fraud Risk Analysis](https://github.com/AjayTiwari94/Banking-Customer-Risk-Transaction-Analysis)
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
-- Sampled **55,554 transactions** from a 6.3M-record PaySim dataset; confirmed 0 duplicates and 0 nulls in SQL and Python
-- Found **18% of customers drove 62% of $8.97bn** total transaction value
-- Fraud concentrated in TRANSFER **(0.94%, 49 cases)** and CASH_OUT **(0.33%, 51 cases)**; zero fraud in PAYMENT, CASH_IN, or DEBIT
-- High-value transactions had **18% greater fraud probability** (0.20% vs 0.17%); built a Power BI dashboard with 4 KPIs and an interactive slicer
+- Analyzed **50K+ transactions** across five payment types, identifying TRANSFER as the highest-risk category with a **0.94% fraud rate**, nearly **2.85 times** the CASH OUT fraud rate.
 
 ---
 
-### [Customer Engagement & Churn Analysis (Spotify)](https://github.com/AjayTiwari94/Customer_Churn_Analysis-Spotify)
+### 4. [Traffic Signal Recognition System](https://github.com/AjayTiwari94/Traffic-Signal-Recognition-System)
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-
-- Built a 3-tier churn segmentation model on **8,000 users** (**25.89% overall churn**) where single-metric models failed to separate groups
-- Segmented into High Risk **(492 users, 28.46%)**, Medium Risk **(2,106, 26.54%)**, and Low Risk **(5,402, 25.40%)**, each mapped to a retention action
-- Found Student + Mobile the highest-churn combination at **29.92%** through subscription x device cross-analysis; followed by Family + Mobile (27.82%) and Family + Desktop (27.52%)
-- Skip rate was the strongest behavioral indicator: **0.3049 (churned)** vs **0.2985 (retained)**
-
----
-
-### [Layoff Trends & Workforce Analysis](https://github.com/AjayTiwari94/Layoff_Trend_And_Workforce_Analysis)
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 
-- Cleaned **3,642 raw records** down to **1,995** by removing 1,647 rows (45%) with missing layoff count and percentage
-- US led with **256,559 layoffs**; India second at **51,234**; Post-IPO stage had the highest exposure at **204,132 layoffs**
-- **2022 was the peak year** at 160,661 layoffs; Q1 2023 alone added 125,000+
-- Consumer industry most impacted at ~**45,182 layoffs**; single largest event: **12,000 employees** from one company
+- Developed a traffic signal detection system using YOLOv8 and the LISA dataset, training an object detection model across **7 classes** and achieving **59.1% mAP@50**.
 
 ---
 
-## 🏆 Achievements
+## Achievements
 
-| Award | Details | Year |
-|---|---|---|
-| **1st Place, Start-Up Arena, NIT Trichy** | Ranked 1st among 80-100 teams (300+ participants); qualified for national finale | 2026 |
-| **INSPIRE Scholarship, Government of India** | Awarded to top 1% in Class 12 board exams nationwide | 2021 |
+- **Shortlisted - IIT Delhi EDC Startup Event**  
+  Selected to represent the startup idea at the IIT Delhi EDC startup event.
+
+- **Finalists - Start Up Arena, NIT Trichy**  
+  Ranked **1st among 80-100 teams** (300+ participants); qualified for national finale.
 
 ---
 
