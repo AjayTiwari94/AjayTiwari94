@@ -55,7 +55,7 @@ I'm particularly interested in opportunities across **Data Analytics, Data Engin
 <tr>
 <td width="50%" valign="top">
 
-### Customer Churn Prediction
+### Customer Churn Prediction & Machine Learning Analysis
 
 **Machine Learning**
 
@@ -65,7 +65,7 @@ Compared classification models using balanced and imbalanced training strategies
 - Balanced SVC: 79% churn recall
 - ANN: 79.91% accuracy
 
-<a href="https://github.com/AjayTiwari94/Customer_Churn_Prediction">View Repository →</a>
+<a href="https://github.com/AjayTiwari94/Customer_Churn_Prediction_and_ML_Analysis">View Repository →</a>
 </td>
 <td width="50%" valign="top">
 
@@ -185,7 +185,7 @@ Analyzed Spotify user churn patterns through subscription and device segmentatio
 
 ## Projects
 
-### 1. [Customer Churn Prediction](https://github.com/AjayTiwari94/Customer_Churn_Prediction)
+### 1. [Customer Churn Prediction and Machine Learning Analysis](https://github.com/AjayTiwari94/Customer_Churn_Prediction_and_ML_Analysis)
 
 **Python | Scikit-learn | Classification | ANN**
 
