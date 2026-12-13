@@ -65,6 +65,7 @@ Compared classification models using balanced and imbalanced training strategies
 - Balanced SVC: 79% churn recall
 - ANN: 79.91% accuracy
 
+<a href="https://github.com/AjayTiwari94/Customer_Churn_Prediction">View Repository →</a>
 </td>
 <td width="50%" valign="top">
 
@@ -184,7 +185,7 @@ Analyzed Spotify user churn patterns through subscription and device segmentatio
 
 ## Projects
 
-### 1. Customer Churn Prediction
+### 1. [Customer Churn Prediction](https://github.com/AjayTiwari94/Customer_Churn_Prediction)
 
 **Python | Scikit-learn | Classification | ANN**
 
